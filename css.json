@@ -1,0 +1,101 @@
+/* Global Styles */
+body {
+      font-family: Arial, sans-serif;
+        margin: 0;
+          padding: 0;
+            background-color: #f4f4f9;
+              color: #333;
+}
+
+header {
+      background-color: #4CAF50;
+        color: white;
+          text-align: center;
+            padding: 30px 0;
+}
+
+header h1 {
+      margin: 0;
+}
+
+header p {
+      font-size: 1.2em;
+}
+
+.courses {
+      padding: 20px;
+        max-width: 1200px;
+          margin: 20px auto;
+}
+
+.course {
+      background-color: white;
+        padding: 20px;
+          margin-bottom: 20px;
+            border-radius: 8px;
+              box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course h3 {
+      margin: 0;
+        font-size: 1.5em;
+}
+
+.course-details {
+      display: none;
+        margin-top: 10px;
+}
+
+button {
+      background-color: #4CAF50;
+        color: white;
+          padding: 10px;
+            border: none;
+              cursor: pointer;
+                border-radius: 5px;
+}
+
+button:hover {
+      background-color: #45a049;
+}
+
+#enrollment-form {
+      background-color: white;
+        padding: 20px;
+          margin: 20px auto;
+            max-width: 600px;
+              border-radius: 8px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+      display: block;
+        margin-top: 10px;
+}
+
+form input, form select {
+      width: 100%;
+        padding: 10px;
+          margin-top: 5px;
+            border: 1px solid #ccc;
+              border-radius: 5px;
+}
+
+form button {
+      width: 100%;
+        margin-top: 20px;
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
